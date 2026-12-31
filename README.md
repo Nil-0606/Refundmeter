@@ -57,4 +57,4 @@ The project uses qualitative interviews with participants from different operati
 
 ## Project Status
 
-Prototype and documentation in progress.
+Prototype and core project documentation completed. Further usability testing and customer-support-specific validation remain.
