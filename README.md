@@ -29,7 +29,8 @@ TrustDesk AI explores a human-in-the-loop approach to AI-assisted support.
 
 ## Prototype
 
-**Live demo:** [Add your Lovable prototype link here]
+**Live demo:** https://trustdesk-ai-xi.vercel.app/
+
 
 ## Research Note
 
