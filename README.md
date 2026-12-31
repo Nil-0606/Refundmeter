@@ -1,4 +1,4 @@
-# trustdesk-ai
+# refundmeter
 An AI-assisted customer support workspace focused on trustworthy refund decisions, evidence-backed recommendations, and human oversight.
 
 trustdesk-ai aims to help customer support teams review refund requests using evidence-backed AI recommendations, clear uncertainty indicators, and human approval.
