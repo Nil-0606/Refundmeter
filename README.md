@@ -7,10 +7,9 @@ It helps customer support teams review refund requests by providing AI-generated
 
 AI can reduce repetitive work in customer support, but a confident mistake can damage user trust. Support teams may also spend time rechecking every AI-generated recommendation because they cannot easily identify which cases need human attention.
 
-## Our Solution
+## Target Persona
 
-Target Persona: Customer Support Team Leads at mid-sized B2B companies who supervise agents handling refund requests and escalations.
-Refundmeter explores a human-in-the-loop approach to AI-assisted support.
+Customer Support Team Leads at mid-sized B2B companies who supervise agents handling refund requests and escalations.
 
 ### Core Features
 
