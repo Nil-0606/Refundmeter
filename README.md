@@ -23,13 +23,13 @@ TrustDesk AI explores a human-in-the-loop approach to AI-assisted support.
 |---|---|
 | [User Research](01_user_research.md) | Interview findings, pain points, and research insights |
 | [Competitive Teardown](02_competitive_teardown.md) | Evaluation of existing AI support tools |
-| [Product Requirements](03_prd.md) | Target user, scope, prioritisation, and AI failure matrix |
+| [Product Requirements](03_prd.md) | Target user, scope, prioritization, and AI failure matrix |
 | [Prototype]([04_prototype/prototype_link.md](https://trustdesk-ai-xi.vercel.app/)) | Prototype link and walkthrough |
 | [Metrics and Rollout](05_metrics_and_rollout.md) | Success metrics, guardrails, and rollout strategy |
 
 ## Prototype
 
-**Live demo:** https://trustdesk-ai-xi.vercel.app
+**Live demo:** https://getrefundmeter.vercel.app/
 
 
 ## Research Note
