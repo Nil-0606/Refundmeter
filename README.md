@@ -31,7 +31,7 @@ Refundmeter explores a human-in-the-loop approach to AI-assisted support.
 
 **Live demo:** https://getrefundmeter.vercel.app/
 
-## 7. Research Limitations
+## Research Limitations
 
 Although the interviews provided useful insights into operational workflows and information verification, the research has some limitations:
 
