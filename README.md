@@ -9,6 +9,7 @@ AI can reduce repetitive work in customer support, but a confident mistake can d
 
 ## Our Solution
 
+Target Persona: Customer Support Team Leads at mid-sized B2B companies who supervise agents handling refund requests and escalations.
 Refundmeter explores a human-in-the-loop approach to AI-assisted support.
 
 ### Core Features
