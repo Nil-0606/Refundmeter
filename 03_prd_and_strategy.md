@@ -48,3 +48,15 @@ Customer-facing chatbot: Effort and risk; does not solve the lead's review job
 - **Microcopy:** "I checked $1,450 and know this can't be undone."
 - **Fallback:** Hold ticket
 - **Feedback signal:** Approval, rejection, later reversal request
+
+### Response slower than 8 seconds
+- **UX pattern:** progress message with a manual review option
+- **Microcopy:** "This is taking longer than usual. You can keep waiting or review manually."
+- **Fallback:** show the ticket and policy for manual review
+- **Feedback signal:** response time, manual fallback chosen
+
+### Missing data
+- **UX pattern:** highlight the missing field and withhold the recommendation
+- **Microcopy:** "Purchase date is missing. Add it to get a recommendation."
+- **Fallback:** request it from the customer or review manually
+- **Feedback signal:** missing field, time to resolve
