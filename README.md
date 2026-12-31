@@ -1,5 +1,5 @@
 # refundmeter
-efundmeter is an AI-assisted customer support workspace designed to help teams make reliable, evidence-based refund decisions with human oversight.
+Refundmeter is an AI-assisted customer support workspace designed to help teams make reliable, evidence-based refund decisions with human oversight.
 
 It helps customer support teams review refund requests by providing AI-generated recommendations backed by relevant evidence, highlighting uncertainty and potential risks, and keeping human agents in control of final approval. By making the reasoning behind each recommendation transparent, Refundmeter aims to reduce manual verification effort while building trust in AI-assisted decision-making.
 
