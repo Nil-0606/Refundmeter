@@ -1,7 +1,7 @@
 # refundmeter
-An AI-assisted customer support workspace focused on trustworthy refund decisions, evidence-backed recommendations, and human oversight.
+efundmeter is an AI-assisted customer support workspace designed to help teams make reliable, evidence-based refund decisions with human oversight.
 
-trustdesk-ai aims to help customer support teams review refund requests using evidence-backed AI recommendations, clear uncertainty indicators, and human approval.
+It helps customer support teams review refund requests by providing AI-generated recommendations backed by relevant evidence, highlighting uncertainty and potential risks, and keeping human agents in control of final approval. By making the reasoning behind each recommendation transparent, Refundmeter aims to reduce manual verification effort while building trust in AI-assisted decision-making.
 
 ## The Problem
 
@@ -9,7 +9,7 @@ AI can reduce repetitive work in customer support, but a confident mistake can d
 
 ## Our Solution
 
-TrustDesk AI explores a human-in-the-loop approach to AI-assisted support.
+Refundmeter explores a human-in-the-loop approach to AI-assisted support.
 
 ### Core Features
 
@@ -24,12 +24,25 @@ TrustDesk AI explores a human-in-the-loop approach to AI-assisted support.
 | [User Research](01_user_research.md) | Interview findings, pain points, and research insights |
 | [Competitive Teardown](02_competitive_teardown.md) | Evaluation of existing AI support tools |
 | [Product Requirements](03_prd.md) | Target user, scope, prioritization, and AI failure matrix |
-| [Prototype]([04_prototype/prototype_link.md](https://trustdesk-ai-xi.vercel.app/)) | Prototype link and walkthrough |
 | [Metrics and Rollout](05_metrics_and_rollout.md) | Success metrics, guardrails, and rollout strategy |
 
 ## Prototype
 
 **Live demo:** https://getrefundmeter.vercel.app/
+
+## 7. Research Limitations
+
+Although the interviews provided useful insights into operational workflows and information verification, the research has some limitations:
+
+1. **Limited sample size:** The research involved only three participants. Therefore, the findings may not represent the experiences of a larger group of users.
+
+2. **Different professional backgrounds:** The participants included a society vice president, a medical representative lead, and a bank manager. They were not all customer-support team leads, the primary target persona of Refundmeter.
+
+3. **Limited persona validation:** The interviews helped identify broader challenges related to incomplete information, verification, and human decision-making. However, they do not directly establish the specific needs of customer-support teams handling refund requests.
+
+4. **Limited AI exposure:** Not every participant had experience with AI-generated recommendations in their professional workflow. In particular, the bank manager had not encountered AI-generated financial recommendations.
+
+5. **Qualitative findings:** The research was based on interviews and personal experiences rather than a large-scale quantitative survey. The findings should therefore be treated as initial insights rather than statistically representative conclusions.
 
 
 ## Research Note
@@ -38,7 +51,7 @@ The project uses qualitative interviews with participants from different operati
 
 ## Technology
 
-- Lovable for rapid prototype development
+- v0 for rapid prototype development
 - GitHub for project documentation and version control
 - Mocked AI outputs for demonstrating the proposed review workflow
 
